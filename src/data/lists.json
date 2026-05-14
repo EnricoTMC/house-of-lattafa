@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "verao",
+    "title": "Top 5 Verão",
+    "subtitle": "Frescor que sobrevive ao calor brasileiro",
+    "perfumeIds": ["supremacy-silver", "hawas", "yara", "asad", "club-de-nuit-intense"],
+    "coverImage": "https://images.unsplash.com/photo-1523293182086-7651a899d37f?w=800&q=80"
+  },
+  {
+    "slug": "balada",
+    "title": "Top 5 Balada",
+    "subtitle": "Bombas doces e magnéticas para a noite",
+    "perfumeIds": ["khamrah", "ultra-male", "asad", "oud-mood", "yara"],
+    "coverImage": "https://images.unsplash.com/photo-1541643600914-78b084683601?w=800&q=80"
+  },
+  {
+    "slug": "trabalho",
+    "title": "Top 5 Trabalho",
+    "subtitle": "Discreto, sofisticado e profissional",
+    "perfumeIds": ["supremacy-silver", "hawas", "club-de-nuit-intense", "asad", "yara"],
+    "coverImage": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800&q=80"
+  },
+  {
+    "slug": "blind-safe",
+    "title": "Top 5 Blind Safe",
+    "subtitle": "Fragrâncias versáteis que agradam a todos os olfatos.",
+    "perfumeIds": [],
+    "coverImage": "https://images.unsplash.com/photo-1615634260167-c8cdede054de?w=800&q=80"
+  },
+  {
+    "slug": "beast-mode",
+    "title": "Top 5 Beast Mode",
+    "subtitle": "Para quem quer ser notado antes mesmo de chegar.",
+    "perfumeIds": [],
+    "coverImage": "https://images.unsplash.com/photo-1588405748880-12d1d2a59d75?w=800&q=80"
+  },
+  {
+    "slug": "noite-seducao",
+    "title": "Top 5 Noite e Sedução",
+    "subtitle": "As fragrâncias mais elogiadas para momentos a dois.",
+    "perfumeIds": [],
+    "coverImage": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=800&q=80"
+  },
+  {
+    "slug": "luxo-acessivel",
+    "title": "Top 5 Luxo Acessível",
+    "subtitle": "O cheiro de perfumes de nicho por um preço real.",
+    "perfumeIds": [],
+    "coverImage": "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=800&q=80"
+  },
+  {
+    "slug": "tesouros-escondidos",
+    "title": "Top 5 Tesouros Escondidos",
+    "subtitle": "Perfumes fora do radar para quem busca exclusividade.",
+    "perfumeIds": [],
+    "coverImage": "https://images.unsplash.com/photo-1610461888750-10bfc601b874?w=800&q=80"
+  },
+  {
+    "slug": "poder-feminino",
+    "title": "Top 5 Poder Feminino",
+    "subtitle": "Fragrâncias árabes marcantes para mulheres decididas.",
+    "perfumeIds": ["yara"],
+    "coverImage": "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=800&q=80"
+  }
+]
