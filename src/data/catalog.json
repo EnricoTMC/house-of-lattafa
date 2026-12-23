@@ -1,0 +1,594 @@
+{
+  "lastUpdatedAt": "2026-12-23T11:45:00.000Z",
+  "verifiedStoresCount": 4,
+  "perfumes": [
+    {
+      "id": "khamrah",
+      "name": "Khamrah",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Kilian Angels' Share",
+      "category": "doces",
+      "occasions": ["Balada", "Encontros", "Noite"],
+      "seasons": ["Inverno", "Outono"],
+      "rating": 4.9,
+      "longevityHours": 12,
+      "projection": "Extrema",
+      "image": "https://cdn.gbmedia.com.br/images/w_1500,f_webp,fl_progressive,q_auto:eco,w_800/v1/imagens/product/MP159768/5fcb5711-7869-4a49-adf5-a6c92e52fcf5-khamrah-lattafa-eau-de-parfum-perfume-unissex-100ml.png",
+      "searchQuery": "Lattafa Khamrah Eau de Parfum 100ml original",
+      "minValidPrice": 165,
+      "maxValidPrice": 420,
+      "averageMarketPrice": 289.9,
+      "description": "Gourmand licoroso de canela, tâmara, praliné e baunilha. A fragrância árabe mais desejada para noites frias e eventos marcantes.",
+      "notes": {
+        "top": ["Canela", "Noz-moscada", "Bergamota"],
+        "heart": ["Tâmara", "Praliné", "Tuberosa"],
+        "base": ["Baunilha", "Fava Tonka", "Madeira de Âmbar", "Benjoim"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 227.0,
+          "url": "https://www.mercadolivre.com.br/perfume-lattafa-khamrah-eau-de-parfum-100-ml/p/MLB22845568",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 244.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Khamrah+Eau+de+Parfum+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Beleza na Web",
+          "sellerBadge": "Loja Oficial Verificada",
+          "price": 279.9,
+          "url": "https://www.belezanaweb.com.br/produto/khamrah-lattafa-eau-de-parfum-perfume-unissex-100ml/",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "asad",
+      "name": "Asad",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Dior Sauvage Elixir",
+      "category": "amadeirados",
+      "occasions": ["Encontros", "Noite", "Trabalho"],
+      "seasons": ["Inverno", "Outono"],
+      "rating": 4.8,
+      "longevityHours": 10,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_661929-MLA118777056008_102026-O.webp",
+      "searchQuery": "Lattafa Asad Eau de Parfum 100ml masculino original",
+      "minValidPrice": 130,
+      "maxValidPrice": 350,
+      "averageMarketPrice": 268.0,
+      "description": "Especiado amadeirado intenso com pimenta preta, tabaco, café e baunilha seca. Entrega presença imediata por uma fração do preço de grife.",
+      "notes": {
+        "top": ["Pimenta Preta", "Tabaco", "Abacaxi"],
+        "heart": ["Patchouli", "Café", "Íris"],
+        "base": ["Baunilha", "Âmbar", "Madeiras Secas", "Benjoim"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 179.9,
+          "url": "https://www.mercadolivre.com.br/perfume-lattafa-asad-eau-de-parfum-100ml-masculino-versao-importada/p/MLB51189130",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 198.0,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Asad+Eau+de+Parfum+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Shopee Oficial",
+          "sellerBadge": "Loja Indicada / Mall Verificada",
+          "price": 215.28,
+          "url": "https://shopee.com.br/search?keyword=Lattafa%20Asad%20100ml%20Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "yara",
+      "name": "Yara",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Feminino",
+      "inspiredBy": "Acorde Cremoso Tropical & Baunilha",
+      "category": "femininos",
+      "occasions": ["Dia a Dia", "Encontros", "Trabalho"],
+      "seasons": ["Primavera", "Verão"],
+      "rating": 4.9,
+      "longevityHours": 8,
+      "projection": "Forte",
+      "image": "https://cdn.gbmedia.com.br/images/w_1500,f_webp,fl_progressive,q_auto:eco,w_800/v1/imagens/product/MP138148/47ce210c-f4f1-4f44-b3e5-f382a110048f-yara-by-lattafa-perfumes-eau-de-parfum-perfume-feminino-100-ml.png",
+      "searchQuery": "Lattafa Yara Rosa Eau de Parfum 100ml feminino original",
+      "minValidPrice": 135,
+      "maxValidPrice": 320,
+      "averageMarketPrice": 257.9,
+      "description": "Frutado cremoso de orquídea, frutas tropicais e baunilha aveludada. O campeão absoluto de elogios da perfumaria árabe feminina.",
+      "notes": {
+        "top": ["Orquídea", "Heliotrópio", "Tangerina"],
+        "heart": ["Acorde Gourmand", "Frutas Tropicais"],
+        "base": ["Baunilha", "Almíscar", "Sândalo"]
+      },
+      "offers": [
+        {
+          "store": "Shopee Oficial",
+          "sellerBadge": "Loja Indicada / Mall Verificada",
+          "price": 179.9,
+          "url": "https://shopee.com.br/search?keyword=Lattafa%20Yara%20100ml%20Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 199.9,
+          "url": "https://www.mercadolivre.com.br/perfume-yara-feminino-lattafa-eau-de-parfum-100ml/p/MLB22398662",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Beleza na Web",
+          "sellerBadge": "Loja Oficial Verificada",
+          "price": 237.9,
+          "url": "https://www.belezanaweb.com.br/produto/yara-by-lattafa-perfumes-eau-de-parfum-perfume-feminino-100-ml/",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "club-de-nuit-intense",
+      "name": "Club de Nuit Intense Man",
+      "brand": "Armaf",
+      "volume": "105 ml",
+      "concentration": "Eau de Toilette",
+      "gender": "Masculino",
+      "inspiredBy": "Creed Aventus",
+      "category": "frescos",
+      "occasions": ["Trabalho", "Encontros", "Casamento"],
+      "seasons": ["Verão", "Outono", "Primavera"],
+      "rating": 4.9,
+      "longevityHours": 10,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_701465-MLA109483577626_042026-O.webp",
+      "searchQuery": "Armaf Club de Nuit Intense Man 105ml original",
+      "minValidPrice": 185,
+      "maxValidPrice": 390,
+      "averageMarketPrice": 299.0,
+      "description": "Cítrico frutado com abacaxi, limão e fundo esfumaçado de bétula. Um dos perfumes mais versáteis e elogiados para qualquer ocasião.",
+      "notes": {
+        "top": ["Limão", "Abacaxi", "Bergamota", "Cassis"],
+        "heart": ["Bétula", "Jasmim", "Rosa"],
+        "base": ["Almíscar", "Âmbar Cinzento", "Patchouli", "Baunilha"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 237.0,
+          "url": "https://www.mercadolivre.com.br/perfume-club-de-nuit-edt-armaf-105ml-masculino/p/MLB7917167",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 259.9,
+          "url": "https://www.amazon.com.br/s?k=Armaf+Club+de+Nuit+Intense+Man+105ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Shopee Oficial",
+          "sellerBadge": "Loja Indicada / Mall Verificada",
+          "price": 269.0,
+          "url": "https://shopee.com.br/search?keyword=Armaf%20Club%20de%20Nuit%20Intense%20105ml",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "fakhar-black",
+      "name": "Fakhar Black",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Yves Saint Laurent Y EDP",
+      "category": "frescos",
+      "occasions": ["Trabalho", "Dia a Dia", "Encontros"],
+      "seasons": ["Verão", "Primavera", "Outono"],
+      "rating": 4.8,
+      "longevityHours": 8,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_837586-MLA121088654012_122026-O.webp",
+      "searchQuery": "Lattafa Fakhar Black Eau de Parfum 100ml original",
+      "minValidPrice": 140,
+      "maxValidPrice": 320,
+      "averageMarketPrice": 249.9,
+      "description": "Aromático limpo de maçã verde, gengibre e sálvia com base ambarada. Excelente assinatura diária para escritório e calor brasileiro.",
+      "notes": {
+        "top": ["Maçã", "Bergamota", "Gengibre"],
+        "heart": ["Lavanda", "Sálvia", "Bagas de Zimbro", "Gerânio"],
+        "base": ["Fava Tonka", "Madeira de Âmbar", "Cedro", "Vetiver"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 189.0,
+          "url": "https://www.mercadolivre.com.br/perfume-arabe-lattafa-fakhar-black-masculino-eau-de-parfum-100ml/p/MLB24563064",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 209.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Fakhar+Black+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "hawas",
+      "name": "Hawas for Him",
+      "brand": "Rasasi",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Paco Rabanne Invictus Aqua",
+      "category": "frescos",
+      "occasions": ["Dia a Dia", "Academia", "Trabalho"],
+      "seasons": ["Verão", "Primavera"],
+      "rating": 4.8,
+      "longevityHours": 9,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_705531-MLA94662432274_102025-O.webp",
+      "searchQuery": "Rasasi Hawas for Him Eau de Parfum 100ml original",
+      "minValidPrice": 155,
+      "maxValidPrice": 350,
+      "averageMarketPrice": 259.0,
+      "description": "Aquático frutado com ameixa, maçã e notas marinhas que projeta muito mesmo no calor intenso. Referência absoluta para dias quentes.",
+      "notes": {
+        "top": ["Maçã", "Bergamota", "Limão", "Canela"],
+        "heart": ["Notas Aquosas", "Ameixa", "Flor de Laranjeira", "Cardamomo"],
+        "base": ["Âmbar Cinzento", "Almíscar", "Madeira Flutuante"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 185.9,
+          "url": "https://www.mercadolivre.com.br/rasasi-oriental-hawas-for-him-tradicional-edp-100ml-para-masculino/p/MLB18965646",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 219.0,
+          "url": "https://www.amazon.com.br/s?k=Rasasi+Hawas+for+Him+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "afnan-9pm",
+      "name": "9PM",
+      "brand": "Afnan",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Jean Paul Gaultier Ultra Male",
+      "category": "doces",
+      "occasions": ["Balada", "Noite", "Encontros"],
+      "seasons": ["Inverno", "Outono"],
+      "rating": 4.9,
+      "longevityHours": 11,
+      "projection": "Extrema",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_856403-MLA102990967497_122025-T.webp",
+      "searchQuery": "Afnan 9PM Eau de Parfum 100ml original",
+      "minValidPrice": 170,
+      "maxValidPrice": 360,
+      "averageMarketPrice": 299.0,
+      "description": "Bomba noturna de maçã doce, baunilha cremosa e fava tonka. Feito para dominar festas e baladas com fixação de madrugada inteira.",
+      "notes": {
+        "top": ["Maçã", "Canela", "Lavanda Silvestre", "Bergamota"],
+        "heart": ["Flor de Laranjeira", "Lírio-do-Vale"],
+        "base": ["Baunilha", "Fava Tonka", "Âmbar", "Patchouli"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 227.9,
+          "url": "https://www.mercadolivre.com.br/afnan-21h-edp-100-ml-masculino/p/MLB47090361",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 249.0,
+          "url": "https://www.amazon.com.br/s?k=Afnan+9PM+Eau+de+Parfum+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "oud-for-glory",
+      "name": "Bade'e Al Oud (Oud for Glory)",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Initio Oud for Greatness",
+      "category": "amadeirados",
+      "occasions": ["Casamento", "Noite", "Encontros"],
+      "seasons": ["Inverno", "Outono"],
+      "rating": 4.9,
+      "longevityHours": 12,
+      "projection": "Extrema",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_724800-MLU72753843962_112023-O.webp",
+      "searchQuery": "Lattafa Badee Al Oud For Glory 100ml original",
+      "minValidPrice": 145,
+      "maxValidPrice": 340,
+      "averageMarketPrice": 245.0,
+      "description": "Oud opulento com açafrão, noz-moscada e lavanda escura. Frasco luxuoso e cheiro de perfumaria de nicho de R$ 2.500 por preço acessível.",
+      "notes": {
+        "top": ["Açafrão", "Noz-moscada", "Lavanda"],
+        "heart": ["Agarwood (Oud)", "Patchouli"],
+        "base": ["Agarwood (Oud)", "Patchouli", "Almíscar"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 168.99,
+          "url": "https://www.mercadolivre.com.br/perfume-badee-al-oud-oud-for-glory-original-100ml/p/MLB19671423",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 199.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Badee+Al+Oud+For+Glory+100ml",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "eclaire",
+      "name": "Eclaire",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Feminino",
+      "inspiredBy": "Giardini di Toscana Bianco Latte",
+      "category": "femininos",
+      "occasions": ["Encontros", "Noite", "Dia a Dia"],
+      "seasons": ["Inverno", "Outono"],
+      "rating": 4.9,
+      "longevityHours": 11,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_835373-MLA117138471149_092026-O.webp",
+      "searchQuery": "Lattafa Eclaire Eau de Parfum 100ml feminino original",
+      "minValidPrice": 180,
+      "maxValidPrice": 390,
+      "averageMarketPrice": 319.0,
+      "description": "Caramelo cremoso, leite quente, mel e baunilha envolvente. Um dos lançamentos gourmand mais virais da Lattafa para quem ama perfumes doces.",
+      "notes": {
+        "top": ["Caramelo", "Leite", "Açúcar"],
+        "heart": ["Mel", "Flores Brancas"],
+        "base": ["Baunilha", "Praliné", "Almíscar"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 249.9,
+          "url": "https://www.mercadolivre.com.br/perfume-lattafa-eclaire-100ml-eau-de-parfum-feminino-original/p/MLB37556304",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 279.0,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Eclaire+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "oud-mood",
+      "name": "Oud Mood",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Oud Oriental Resinoso Clássico",
+      "category": "amadeirados",
+      "occasions": ["Casamento", "Noite", "Encontros"],
+      "seasons": ["Inverno", "Outono"],
+      "rating": 4.7,
+      "longevityHours": 13,
+      "projection": "Extrema",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_663512-MLU76071684958_052024-O.webp",
+      "searchQuery": "Lattafa Oud Mood Eau de Parfum 100ml original",
+      "minValidPrice": 130,
+      "maxValidPrice": 310,
+      "averageMarketPrice": 229.0,
+      "description": "Rosa, açafrão, caramelo resinoso e oud adocicado. Entrega a experiência árabe tradicional com fixação que passa de 12 horas na pele.",
+      "notes": {
+        "top": ["Rosa", "Açafrão", "Pimenta"],
+        "heart": ["Agarwood (Oud)", "Caramelo", "Patchouli"],
+        "base": ["Resinas", "Âmbar", "Incenso", "Almíscar"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 159.9,
+          "url": "https://www.mercadolivre.com.br/perfume-lattafa-oud-mood-eau-de-parfum-100ml-unissex/p/MLB36718997",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 184.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Oud+Mood+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "supremacy-silver",
+      "name": "Supremacy Silver",
+      "brand": "Afnan",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Creed Aventus (Batch Frutado)",
+      "category": "frescos",
+      "occasions": ["Trabalho", "Dia a Dia", "Casamento"],
+      "seasons": ["Primavera", "Verão", "Outono"],
+      "rating": 4.8,
+      "longevityHours": 8,
+      "projection": "Moderada",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_847299-MLU73046812205_112023-O.webp",
+      "searchQuery": "Afnan Supremacy Silver Eau de Parfum 100ml original",
+      "minValidPrice": 210,
+      "maxValidPrice": 420,
+      "averageMarketPrice": 329.0,
+      "description": "Abertura frutada de abacaxi e groselha negra com bétula elegante e limpa. Mais equilibrado e refinado para ambiente corporativo.",
+      "notes": {
+        "top": ["Abacaxi", "Groselha Negra", "Bergamota", "Maçã"],
+        "heart": ["Bétula", "Patchouli", "Jasmim Marroquino", "Rosa"],
+        "base": ["Almíscar", "Musgo de Carvalho", "Âmbar Cinzento", "Baunilha"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 269.9,
+          "url": "https://www.mercadolivre.com.br/afnan-supremacy-silver-para-homens-150ml-edp/p/MLB28321225",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 302.68,
+          "url": "https://www.amazon.com.br/s?k=Afnan+Supremacy+Silver+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "kismet-magic",
+      "name": "Kismet Magic (Angel)",
+      "brand": "Maison Alhambra",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Kilian Angels' Share",
+      "category": "doces",
+      "occasions": ["Encontros", "Noite", "Balada"],
+      "seasons": ["Inverno", "Outono"],
+      "rating": 4.8,
+      "longevityHours": 9,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_942448-MLA84980388079_052025-O.webp",
+      "searchQuery": "Maison Alhambra Kismet Magic Angel 100ml original",
+      "minValidPrice": 145,
+      "maxValidPrice": 320,
+      "averageMarketPrice": 249.0,
+      "description": "Conhaque quente, canela, fava tonka e carvalho doce. Alternativa mais alcoólica e próxima do Angels' Share com ótimo custo-benefício.",
+      "notes": {
+        "top": ["Conhaque"],
+        "heart": ["Canela", "Fava Tonka", "Carvalho"],
+        "base": ["Praliné", "Baunilha", "Sândalo"]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 179.0,
+          "url": "https://www.mercadolivre.com.br/kismet-magic-maison-alhambra-eau-de-parfum-unissex-100-ml/p/MLB23678287",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 209.9,
+          "url": "https://www.amazon.com.br/s?k=Maison+Alhambra+Kismet+Magic+100ml",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    }
+  ]
+}
