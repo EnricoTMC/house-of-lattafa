@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-12-23T11:45:00.000Z",
+  "lastUpdatedAt": "2026-12-23T12:00:00.000Z",
   "verifiedStoresCount": 4,
   "perfumes": [
     {
@@ -11,8 +11,15 @@
       "gender": "Unissex",
       "inspiredBy": "Kilian Angels' Share",
       "category": "doces",
-      "occasions": ["Balada", "Encontros", "Noite"],
-      "seasons": ["Inverno", "Outono"],
+      "occasions": [
+        "Balada",
+        "Encontros",
+        "Noite"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
       "rating": 4.9,
       "longevityHours": 12,
       "projection": "Extrema",
@@ -23,9 +30,22 @@
       "averageMarketPrice": 289.9,
       "description": "Gourmand licoroso de canela, tâmara, praliné e baunilha. A fragrância árabe mais desejada para noites frias e eventos marcantes.",
       "notes": {
-        "top": ["Canela", "Noz-moscada", "Bergamota"],
-        "heart": ["Tâmara", "Praliné", "Tuberosa"],
-        "base": ["Baunilha", "Fava Tonka", "Madeira de Âmbar", "Benjoim"]
+        "top": [
+          "Canela",
+          "Noz-moscada",
+          "Bergamota"
+        ],
+        "heart": [
+          "Tâmara",
+          "Praliné",
+          "Tuberosa"
+        ],
+        "base": [
+          "Baunilha",
+          "Fava Tonka",
+          "Madeira de Âmbar",
+          "Benjoim"
+        ]
       },
       "offers": [
         {
@@ -66,8 +86,15 @@
       "gender": "Masculino",
       "inspiredBy": "Dior Sauvage Elixir",
       "category": "amadeirados",
-      "occasions": ["Encontros", "Noite", "Trabalho"],
-      "seasons": ["Inverno", "Outono"],
+      "occasions": [
+        "Encontros",
+        "Noite",
+        "Trabalho"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
       "rating": 4.8,
       "longevityHours": 10,
       "projection": "Forte",
@@ -78,9 +105,22 @@
       "averageMarketPrice": 268.0,
       "description": "Especiado amadeirado intenso com pimenta preta, tabaco, café e baunilha seca. Entrega presença imediata por uma fração do preço de grife.",
       "notes": {
-        "top": ["Pimenta Preta", "Tabaco", "Abacaxi"],
-        "heart": ["Patchouli", "Café", "Íris"],
-        "base": ["Baunilha", "Âmbar", "Madeiras Secas", "Benjoim"]
+        "top": [
+          "Pimenta Preta",
+          "Tabaco",
+          "Abacaxi"
+        ],
+        "heart": [
+          "Patchouli",
+          "Café",
+          "Íris"
+        ],
+        "base": [
+          "Baunilha",
+          "Âmbar",
+          "Madeiras Secas",
+          "Benjoim"
+        ]
       },
       "offers": [
         {
@@ -121,8 +161,15 @@
       "gender": "Feminino",
       "inspiredBy": "Acorde Cremoso Tropical & Baunilha",
       "category": "femininos",
-      "occasions": ["Dia a Dia", "Encontros", "Trabalho"],
-      "seasons": ["Primavera", "Verão"],
+      "occasions": [
+        "Dia a Dia",
+        "Encontros",
+        "Trabalho"
+      ],
+      "seasons": [
+        "Primavera",
+        "Verão"
+      ],
       "rating": 4.9,
       "longevityHours": 8,
       "projection": "Forte",
@@ -133,9 +180,20 @@
       "averageMarketPrice": 257.9,
       "description": "Frutado cremoso de orquídea, frutas tropicais e baunilha aveludada. O campeão absoluto de elogios da perfumaria árabe feminina.",
       "notes": {
-        "top": ["Orquídea", "Heliotrópio", "Tangerina"],
-        "heart": ["Acorde Gourmand", "Frutas Tropicais"],
-        "base": ["Baunilha", "Almíscar", "Sândalo"]
+        "top": [
+          "Orquídea",
+          "Heliotrópio",
+          "Tangerina"
+        ],
+        "heart": [
+          "Acorde Gourmand",
+          "Frutas Tropicais"
+        ],
+        "base": [
+          "Baunilha",
+          "Almíscar",
+          "Sândalo"
+        ]
       },
       "offers": [
         {
@@ -176,8 +234,16 @@
       "gender": "Masculino",
       "inspiredBy": "Creed Aventus",
       "category": "frescos",
-      "occasions": ["Trabalho", "Encontros", "Casamento"],
-      "seasons": ["Verão", "Outono", "Primavera"],
+      "occasions": [
+        "Trabalho",
+        "Encontros",
+        "Casamento"
+      ],
+      "seasons": [
+        "Verão",
+        "Outono",
+        "Primavera"
+      ],
       "rating": 4.9,
       "longevityHours": 10,
       "projection": "Forte",
@@ -188,9 +254,23 @@
       "averageMarketPrice": 299.0,
       "description": "Cítrico frutado com abacaxi, limão e fundo esfumaçado de bétula. Um dos perfumes mais versáteis e elogiados para qualquer ocasião.",
       "notes": {
-        "top": ["Limão", "Abacaxi", "Bergamota", "Cassis"],
-        "heart": ["Bétula", "Jasmim", "Rosa"],
-        "base": ["Almíscar", "Âmbar Cinzento", "Patchouli", "Baunilha"]
+        "top": [
+          "Limão",
+          "Abacaxi",
+          "Bergamota",
+          "Cassis"
+        ],
+        "heart": [
+          "Bétula",
+          "Jasmim",
+          "Rosa"
+        ],
+        "base": [
+          "Almíscar",
+          "Âmbar Cinzento",
+          "Patchouli",
+          "Baunilha"
+        ]
       },
       "offers": [
         {
@@ -231,8 +311,16 @@
       "gender": "Masculino",
       "inspiredBy": "Yves Saint Laurent Y EDP",
       "category": "frescos",
-      "occasions": ["Trabalho", "Dia a Dia", "Encontros"],
-      "seasons": ["Verão", "Primavera", "Outono"],
+      "occasions": [
+        "Trabalho",
+        "Dia a Dia",
+        "Encontros"
+      ],
+      "seasons": [
+        "Verão",
+        "Primavera",
+        "Outono"
+      ],
       "rating": 4.8,
       "longevityHours": 8,
       "projection": "Forte",
@@ -243,9 +331,23 @@
       "averageMarketPrice": 249.9,
       "description": "Aromático limpo de maçã verde, gengibre e sálvia com base ambarada. Excelente assinatura diária para escritório e calor brasileiro.",
       "notes": {
-        "top": ["Maçã", "Bergamota", "Gengibre"],
-        "heart": ["Lavanda", "Sálvia", "Bagas de Zimbro", "Gerânio"],
-        "base": ["Fava Tonka", "Madeira de Âmbar", "Cedro", "Vetiver"]
+        "top": [
+          "Maçã",
+          "Bergamota",
+          "Gengibre"
+        ],
+        "heart": [
+          "Lavanda",
+          "Sálvia",
+          "Bagas de Zimbro",
+          "Gerânio"
+        ],
+        "base": [
+          "Fava Tonka",
+          "Madeira de Âmbar",
+          "Cedro",
+          "Vetiver"
+        ]
       },
       "offers": [
         {
@@ -277,8 +379,15 @@
       "gender": "Masculino",
       "inspiredBy": "Paco Rabanne Invictus Aqua",
       "category": "frescos",
-      "occasions": ["Dia a Dia", "Academia", "Trabalho"],
-      "seasons": ["Verão", "Primavera"],
+      "occasions": [
+        "Dia a Dia",
+        "Academia",
+        "Trabalho"
+      ],
+      "seasons": [
+        "Verão",
+        "Primavera"
+      ],
       "rating": 4.8,
       "longevityHours": 9,
       "projection": "Forte",
@@ -289,9 +398,23 @@
       "averageMarketPrice": 259.0,
       "description": "Aquático frutado com ameixa, maçã e notas marinhas que projeta muito mesmo no calor intenso. Referência absoluta para dias quentes.",
       "notes": {
-        "top": ["Maçã", "Bergamota", "Limão", "Canela"],
-        "heart": ["Notas Aquosas", "Ameixa", "Flor de Laranjeira", "Cardamomo"],
-        "base": ["Âmbar Cinzento", "Almíscar", "Madeira Flutuante"]
+        "top": [
+          "Maçã",
+          "Bergamota",
+          "Limão",
+          "Canela"
+        ],
+        "heart": [
+          "Notas Aquosas",
+          "Ameixa",
+          "Flor de Laranjeira",
+          "Cardamomo"
+        ],
+        "base": [
+          "Âmbar Cinzento",
+          "Almíscar",
+          "Madeira Flutuante"
+        ]
       },
       "offers": [
         {
@@ -323,8 +446,15 @@
       "gender": "Masculino",
       "inspiredBy": "Jean Paul Gaultier Ultra Male",
       "category": "doces",
-      "occasions": ["Balada", "Noite", "Encontros"],
-      "seasons": ["Inverno", "Outono"],
+      "occasions": [
+        "Balada",
+        "Noite",
+        "Encontros"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
       "rating": 4.9,
       "longevityHours": 11,
       "projection": "Extrema",
@@ -335,9 +465,22 @@
       "averageMarketPrice": 299.0,
       "description": "Bomba noturna de maçã doce, baunilha cremosa e fava tonka. Feito para dominar festas e baladas com fixação de madrugada inteira.",
       "notes": {
-        "top": ["Maçã", "Canela", "Lavanda Silvestre", "Bergamota"],
-        "heart": ["Flor de Laranjeira", "Lírio-do-Vale"],
-        "base": ["Baunilha", "Fava Tonka", "Âmbar", "Patchouli"]
+        "top": [
+          "Maçã",
+          "Canela",
+          "Lavanda Silvestre",
+          "Bergamota"
+        ],
+        "heart": [
+          "Flor de Laranjeira",
+          "Lírio-do-Vale"
+        ],
+        "base": [
+          "Baunilha",
+          "Fava Tonka",
+          "Âmbar",
+          "Patchouli"
+        ]
       },
       "offers": [
         {
@@ -369,8 +512,15 @@
       "gender": "Unissex",
       "inspiredBy": "Initio Oud for Greatness",
       "category": "amadeirados",
-      "occasions": ["Casamento", "Noite", "Encontros"],
-      "seasons": ["Inverno", "Outono"],
+      "occasions": [
+        "Casamento",
+        "Noite",
+        "Encontros"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
       "rating": 4.9,
       "longevityHours": 12,
       "projection": "Extrema",
@@ -381,9 +531,20 @@
       "averageMarketPrice": 245.0,
       "description": "Oud opulento com açafrão, noz-moscada e lavanda escura. Frasco luxuoso e cheiro de perfumaria de nicho de R$ 2.500 por preço acessível.",
       "notes": {
-        "top": ["Açafrão", "Noz-moscada", "Lavanda"],
-        "heart": ["Agarwood (Oud)", "Patchouli"],
-        "base": ["Agarwood (Oud)", "Patchouli", "Almíscar"]
+        "top": [
+          "Açafrão",
+          "Noz-moscada",
+          "Lavanda"
+        ],
+        "heart": [
+          "Agarwood (Oud)",
+          "Patchouli"
+        ],
+        "base": [
+          "Agarwood (Oud)",
+          "Patchouli",
+          "Almíscar"
+        ]
       },
       "offers": [
         {
@@ -415,8 +576,15 @@
       "gender": "Feminino",
       "inspiredBy": "Giardini di Toscana Bianco Latte",
       "category": "femininos",
-      "occasions": ["Encontros", "Noite", "Dia a Dia"],
-      "seasons": ["Inverno", "Outono"],
+      "occasions": [
+        "Encontros",
+        "Noite",
+        "Dia a Dia"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
       "rating": 4.9,
       "longevityHours": 11,
       "projection": "Forte",
@@ -427,9 +595,20 @@
       "averageMarketPrice": 319.0,
       "description": "Caramelo cremoso, leite quente, mel e baunilha envolvente. Um dos lançamentos gourmand mais virais da Lattafa para quem ama perfumes doces.",
       "notes": {
-        "top": ["Caramelo", "Leite", "Açúcar"],
-        "heart": ["Mel", "Flores Brancas"],
-        "base": ["Baunilha", "Praliné", "Almíscar"]
+        "top": [
+          "Caramelo",
+          "Leite",
+          "Açúcar"
+        ],
+        "heart": [
+          "Mel",
+          "Flores Brancas"
+        ],
+        "base": [
+          "Baunilha",
+          "Praliné",
+          "Almíscar"
+        ]
       },
       "offers": [
         {
@@ -461,8 +640,15 @@
       "gender": "Unissex",
       "inspiredBy": "Oud Oriental Resinoso Clássico",
       "category": "amadeirados",
-      "occasions": ["Casamento", "Noite", "Encontros"],
-      "seasons": ["Inverno", "Outono"],
+      "occasions": [
+        "Casamento",
+        "Noite",
+        "Encontros"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
       "rating": 4.7,
       "longevityHours": 13,
       "projection": "Extrema",
@@ -473,9 +659,22 @@
       "averageMarketPrice": 229.0,
       "description": "Rosa, açafrão, caramelo resinoso e oud adocicado. Entrega a experiência árabe tradicional com fixação que passa de 12 horas na pele.",
       "notes": {
-        "top": ["Rosa", "Açafrão", "Pimenta"],
-        "heart": ["Agarwood (Oud)", "Caramelo", "Patchouli"],
-        "base": ["Resinas", "Âmbar", "Incenso", "Almíscar"]
+        "top": [
+          "Rosa",
+          "Açafrão",
+          "Pimenta"
+        ],
+        "heart": [
+          "Agarwood (Oud)",
+          "Caramelo",
+          "Patchouli"
+        ],
+        "base": [
+          "Resinas",
+          "Âmbar",
+          "Incenso",
+          "Almíscar"
+        ]
       },
       "offers": [
         {
@@ -507,8 +706,16 @@
       "gender": "Masculino",
       "inspiredBy": "Creed Aventus (Batch Frutado)",
       "category": "frescos",
-      "occasions": ["Trabalho", "Dia a Dia", "Casamento"],
-      "seasons": ["Primavera", "Verão", "Outono"],
+      "occasions": [
+        "Trabalho",
+        "Dia a Dia",
+        "Casamento"
+      ],
+      "seasons": [
+        "Primavera",
+        "Verão",
+        "Outono"
+      ],
       "rating": 4.8,
       "longevityHours": 8,
       "projection": "Moderada",
@@ -519,9 +726,24 @@
       "averageMarketPrice": 329.0,
       "description": "Abertura frutada de abacaxi e groselha negra com bétula elegante e limpa. Mais equilibrado e refinado para ambiente corporativo.",
       "notes": {
-        "top": ["Abacaxi", "Groselha Negra", "Bergamota", "Maçã"],
-        "heart": ["Bétula", "Patchouli", "Jasmim Marroquino", "Rosa"],
-        "base": ["Almíscar", "Musgo de Carvalho", "Âmbar Cinzento", "Baunilha"]
+        "top": [
+          "Abacaxi",
+          "Groselha Negra",
+          "Bergamota",
+          "Maçã"
+        ],
+        "heart": [
+          "Bétula",
+          "Patchouli",
+          "Jasmim Marroquino",
+          "Rosa"
+        ],
+        "base": [
+          "Almíscar",
+          "Musgo de Carvalho",
+          "Âmbar Cinzento",
+          "Baunilha"
+        ]
       },
       "offers": [
         {
@@ -553,8 +775,15 @@
       "gender": "Unissex",
       "inspiredBy": "Kilian Angels' Share",
       "category": "doces",
-      "occasions": ["Encontros", "Noite", "Balada"],
-      "seasons": ["Inverno", "Outono"],
+      "occasions": [
+        "Encontros",
+        "Noite",
+        "Balada"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
       "rating": 4.8,
       "longevityHours": 9,
       "projection": "Forte",
@@ -565,9 +794,19 @@
       "averageMarketPrice": 249.0,
       "description": "Conhaque quente, canela, fava tonka e carvalho doce. Alternativa mais alcoólica e próxima do Angels' Share com ótimo custo-benefício.",
       "notes": {
-        "top": ["Conhaque"],
-        "heart": ["Canela", "Fava Tonka", "Carvalho"],
-        "base": ["Praliné", "Baunilha", "Sândalo"]
+        "top": [
+          "Conhaque"
+        ],
+        "heart": [
+          "Canela",
+          "Fava Tonka",
+          "Carvalho"
+        ],
+        "base": [
+          "Praliné",
+          "Baunilha",
+          "Sândalo"
+        ]
       },
       "offers": [
         {
@@ -587,6 +826,808 @@
           "verified": true,
           "freeShipping": true,
           "checkedAt": "2026-12-23T11:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "khamrah-qahwa",
+      "name": "Khamrah Qahwa",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Khamrah com Café Árabe Torrado",
+      "category": "doces",
+      "occasions": [
+        "Noite",
+        "Balada",
+        "Encontros"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
+      "rating": 4.9,
+      "longevityHours": 12,
+      "projection": "Extrema",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_669509-MLA122477217413_112026-O.webp",
+      "searchQuery": "Lattafa Khamrah Qahwa Eau de Parfum 100ml original",
+      "minValidPrice": 160,
+      "maxValidPrice": 420,
+      "averageMarketPrice": 269.9,
+      "description": "Versão ainda mais envolvente do Khamrah, acrescentando café arábica torrado, cardamomo e gengibre para equilibrar o dulçor do praliné.",
+      "notes": {
+        "top": [
+          "Canela",
+          "Cardamomo",
+          "Gengibre"
+        ],
+        "heart": [
+          "Praliné",
+          "Frutas Cristalizadas",
+          "Flores Brancas"
+        ],
+        "base": [
+          "Baunilha",
+          "Café",
+          "Fava Tonka",
+          "Benjoim",
+          "Almíscar"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 192.96,
+          "url": "https://www.mercadolivre.com.br/perfume-arabe-khamrah-qahwa-edp-100ml-unissex/p/MLB31178643",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 229.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Khamrah+Qahwa+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Shopee Oficial",
+          "sellerBadge": "Loja Indicada / Mall Verificada",
+          "price": 239.0,
+          "url": "https://shopee.com.br/search?keyword=Lattafa%20Khamrah%20Qahwa%20100ml%20Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "asad-zanzibar",
+      "name": "Asad Zanzibar",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Jean Paul Gaultier Le Beau (vibe coco e lavanda)",
+      "category": "frescos",
+      "occasions": [
+        "Dia a Dia",
+        "Encontros",
+        "Verão"
+      ],
+      "seasons": [
+        "Verão",
+        "Primavera"
+      ],
+      "rating": 4.7,
+      "longevityHours": 8,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_691216-MLA117289328497_092026-O.webp",
+      "searchQuery": "Lattafa Asad Zanzibar Eau de Parfum 100ml original",
+      "minValidPrice": 125,
+      "maxValidPrice": 320,
+      "averageMarketPrice": 229.9,
+      "description": "Água de coco fresca, lavanda do mar, pimenta preta e baunilha cremosa. A versão tropical e solar da linha Asad.",
+      "notes": {
+        "top": [
+          "Lavanda",
+          "Pimenta Preta"
+        ],
+        "heart": [
+          "Água de Coco",
+          "Íris",
+          "Sal Marinho"
+        ],
+        "base": [
+          "Baunilha",
+          "Incenso"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 159.0,
+          "url": "https://www.mercadolivre.com.br/lattafa-asad-zanzibar-masculino-100ml/p/MLB35836518",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 189.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Asad+Zanzibar+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "yara-tous",
+      "name": "Yara Tous",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Feminino",
+      "inspiredBy": "Paco Rabanne Fame",
+      "category": "femininos",
+      "occasions": [
+        "Dia a Dia",
+        "Verão",
+        "Encontros"
+      ],
+      "seasons": [
+        "Verão",
+        "Primavera"
+      ],
+      "rating": 4.9,
+      "longevityHours": 8,
+      "projection": "Forte",
+      "image": "https://cdn.gbmedia.com.br/images/w_1500,f_webp,fl_progressive,q_auto:eco,w_800/v1/imagens/product/MP255598/85c2ecf0-aafb-413d-962f-637d56b536be-yara-tous-lattafa-eau-de-parfum-perfume-feminino-100ml.png",
+      "searchQuery": "Lattafa Yara Tous Eau de Parfum 100ml feminino original",
+      "minValidPrice": 135,
+      "maxValidPrice": 320,
+      "averageMarketPrice": 258.9,
+      "description": "Manga suculenta, coco cremoso e maracujá sobre fundo de baunilha e almíscar. Um dos femininos tropicais mais elogiados no verão.",
+      "notes": {
+        "top": [
+          "Manga",
+          "Coco",
+          "Maracujá"
+        ],
+        "heart": [
+          "Jasmim",
+          "Heliotrópio",
+          "Flor de Laranjeira"
+        ],
+        "base": [
+          "Baunilha",
+          "Cashmeran",
+          "Almíscar"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 176.36,
+          "url": "https://www.mercadolivre.com.br/perfume-arabe-yara-tous-lattafa-feminino-edp-100ml/p/MLB25553004",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Beleza na Web",
+          "sellerBadge": "Loja Oficial Verificada",
+          "price": 229.9,
+          "url": "https://www.belezanaweb.com.br/produto/yara-tous-lattafa-eau-de-parfum-perfume-feminino-100ml/",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 214.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Yara+Tous+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "yara-moi",
+      "name": "Yara Moi",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Feminino",
+      "inspiredBy": "Floral Gourmand de Pêssego e Caramelo",
+      "category": "femininos",
+      "occasions": [
+        "Encontros",
+        "Trabalho",
+        "Noite"
+      ],
+      "seasons": [
+        "Outono",
+        "Primavera",
+        "Inverno"
+      ],
+      "rating": 4.8,
+      "longevityHours": 8,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_627447-MLA116941635999_082026-O.webp",
+      "searchQuery": "Lattafa Yara Moi Eau de Parfum 100ml feminino original",
+      "minValidPrice": 140,
+      "maxValidPrice": 330,
+      "averageMarketPrice": 279.9,
+      "description": "Conhecido como Yara Branco: pêssego, jasmim, caramelo cremoso e sândalo elegante. Mais sofisticado e menos infantil que o Yara tradicional.",
+      "notes": {
+        "top": [
+          "Jasmim",
+          "Pêssego"
+        ],
+        "heart": [
+          "Caramelo",
+          "Âmbar"
+        ],
+        "base": [
+          "Patchouli",
+          "Sândalo"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 199.35,
+          "url": "https://www.mercadolivre.com.br/perfume-yara-moi-lattafa-eau-de-parfum-feminino-100ml/p/MLB32288168",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 227.35,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Yara+Moi+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "nebras",
+      "name": "Nebras",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Feminino",
+      "inspiredBy": "Billie Eilish EDP",
+      "category": "femininos",
+      "occasions": [
+        "Encontros",
+        "Noite",
+        "Dia a Dia"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
+      "rating": 4.9,
+      "longevityHours": 10,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_793002-MLA87907072827_072025-O.webp",
+      "searchQuery": "Lattafa Pride Nebras Eau de Parfum 100ml original",
+      "minValidPrice": 170,
+      "maxValidPrice": 380,
+      "averageMarketPrice": 299.0,
+      "description": "Baunilha cremosa, cacau quente e frutas vermelhas com acabamento luxuoso da linha Lattafa Pride. Viciante para amantes de gourmands.",
+      "notes": {
+        "top": [
+          "Frutas Vermelhas",
+          "Mandarina"
+        ],
+        "heart": [
+          "Baunilha",
+          "Cacau",
+          "Rosa"
+        ],
+        "base": [
+          "Açúcar",
+          "Fava Tonka",
+          "Âmbar",
+          "Almíscar"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 229.9,
+          "url": "https://www.mercadolivre.com.br/lattafa-nebras-pride-edp-100-ml/p/MLB22695036",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 259.0,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Nebras+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "fakhar-rose",
+      "name": "Fakhar Rose",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Feminino",
+      "inspiredBy": "Givenchy L'Interdit",
+      "category": "femininos",
+      "occasions": [
+        "Casamento",
+        "Encontros",
+        "Trabalho"
+      ],
+      "seasons": [
+        "Primavera",
+        "Outono",
+        "Inverno"
+      ],
+      "rating": 4.8,
+      "longevityHours": 9,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_750217-MLA114107455086_082026-O.webp",
+      "searchQuery": "Lattafa Fakhar Rose Feminino Eau de Parfum 100ml original",
+      "minValidPrice": 135,
+      "maxValidPrice": 330,
+      "averageMarketPrice": 255.0,
+      "description": "Floral branco marcante com tuberosa, jasmim, romã e baunilha elegante. Conhecido como o perfume da sereia pelo brilho e rastro refinado.",
+      "notes": {
+        "top": [
+          "Frutas Vermelhas",
+          "Romã",
+          "Lírio",
+          "Aldeídos"
+        ],
+        "heart": [
+          "Tuberosa",
+          "Jasmim",
+          "Gardênia",
+          "Rosa"
+        ],
+        "base": [
+          "Baunilha",
+          "Almíscar Branco",
+          "Ambroxan",
+          "Sândalo"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 169.0,
+          "url": "https://www.mercadolivre.com.br/perfume-da-sereia-lattafa-fakhar-rose-feminino-eau-de-parfum/p/MLB64151935",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 219.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Fakhar+Rose+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "maahir-legacy",
+      "name": "Maahir Legacy",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Parfums de Marly Sedley",
+      "category": "frescos",
+      "occasions": [
+        "Verão",
+        "Trabalho",
+        "Dia a Dia"
+      ],
+      "seasons": [
+        "Verão",
+        "Primavera"
+      ],
+      "rating": 4.8,
+      "longevityHours": 8,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_706881-MLU76828406128_062024-O.webp",
+      "searchQuery": "Lattafa Maahir Legacy Eau de Parfum 100ml original",
+      "minValidPrice": 175,
+      "maxValidPrice": 380,
+      "averageMarketPrice": 289.0,
+      "description": "Lima fresca, hortelã gelada, toranja e lavanda metálica em frasco escultural prateado. Um dos melhores frescos árabes para dias muito quentes.",
+      "notes": {
+        "top": [
+          "Lima",
+          "Hortelã",
+          "Toranja",
+          "Lavanda",
+          "Abacaxi"
+        ],
+        "heart": [
+          "Bagas de Zimbro",
+          "Alecrim",
+          "Olíbano",
+          "Pimenta Preta"
+        ],
+        "base": [
+          "Ambroxan",
+          "Musgo de Carvalho",
+          "Vetiver",
+          "Fava Tonka"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 229.0,
+          "url": "https://www.mercadolivre.com.br/lattafa-maahir-legacy-edp-masculino/p/MLB37755803",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 259.0,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Maahir+Legacy+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "raghba",
+      "name": "Raghba",
+      "brand": "Lattafa",
+      "volume": "100 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Baunilha Açucarada com Oud e Incenso",
+      "category": "doces",
+      "occasions": [
+        "Noite",
+        "Encontros",
+        "Inverno"
+      ],
+      "seasons": [
+        "Inverno",
+        "Outono"
+      ],
+      "rating": 4.7,
+      "longevityHours": 11,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997808-MLU72227258914_102023-O.webp",
+      "searchQuery": "Lattafa Raghba Eau de Parfum 100ml original",
+      "minValidPrice": 110,
+      "maxValidPrice": 260,
+      "averageMarketPrice": 186.99,
+      "description": "Clássico custo-benefício da Lattafa: baunilha quente, açúcar queimado, incenso suave e sândalo. Entrega performance enorme custando pouco.",
+      "notes": {
+        "top": [
+          "Baunilha",
+          "Açúcar"
+        ],
+        "heart": [
+          "Agarwood (Oud)",
+          "Incenso"
+        ],
+        "base": [
+          "Sândalo",
+          "Almíscar"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Platinum Verificado",
+          "price": 128.0,
+          "url": "https://www.mercadolivre.com.br/perfume-arabe-raghba-lattafa-edp-100ml-50ml/p/MLB27771126",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 159.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Raghba+100ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "turathi-blue",
+      "name": "Turathi Blue",
+      "brand": "Afnan",
+      "volume": "90 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Masculino",
+      "inspiredBy": "Bvlgari Le Gemme Tygar",
+      "category": "frescos",
+      "occasions": [
+        "Trabalho",
+        "Dia a Dia",
+        "Verão"
+      ],
+      "seasons": [
+        "Verão",
+        "Primavera",
+        "Outono"
+      ],
+      "rating": 4.9,
+      "longevityHours": 9,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_747112-MLA118591165179_102026-O.webp",
+      "searchQuery": "Afnan Turathi Blue Eau de Parfum 90ml original",
+      "minValidPrice": 195,
+      "maxValidPrice": 390,
+      "averageMarketPrice": 319.0,
+      "description": "Explosão cítrica de toranja suculenta com âmbar moderno e madeiras limpas. Considerado um dos melhores perfumes árabes masculinos de assinatura.",
+      "notes": {
+        "top": [
+          "Toranja",
+          "Cítricos Frescos"
+        ],
+        "heart": [
+          "Âmbar",
+          "Notas Amadeiradas"
+        ],
+        "base": [
+          "Almíscar",
+          "Especiarias",
+          "Patchouli"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 249.0,
+          "url": "https://www.mercadolivre.com.br/perfume-arabe-afnan-turathi-blue-edp-90ml/p/MLB24828377",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 289.0,
+          "url": "https://www.amazon.com.br/s?k=Afnan+Turathi+Blue+90ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "club-de-nuit-untold",
+      "name": "Club de Nuit Untold",
+      "brand": "Armaf",
+      "volume": "105 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Maison Francis Kurkdjian Baccarat Rouge 540",
+      "category": "doces",
+      "occasions": [
+        "Casamento",
+        "Noite",
+        "Encontros"
+      ],
+      "seasons": [
+        "Outono",
+        "Inverno",
+        "Primavera"
+      ],
+      "rating": 4.8,
+      "longevityHours": 11,
+      "projection": "Extrema",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_897800-MLA54976209914_042023-O.webp",
+      "searchQuery": "Armaf Club de Nuit Untold Eau de Parfum 105ml original",
+      "minValidPrice": 220,
+      "maxValidPrice": 460,
+      "averageMarketPrice": 379.46,
+      "description": "Açafrão, jasmim, madeira de âmbar e resina doce arejada. A alternativa árabe mais fiel e potente ao lendário Baccarat Rouge 540.",
+      "notes": {
+        "top": [
+          "Açafrão",
+          "Jasmim"
+        ],
+        "heart": [
+          "Madeira de Âmbar",
+          "Âmbar Cinzento"
+        ],
+        "base": [
+          "Resina de Abeto",
+          "Cedro"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 277.0,
+          "url": "https://www.mercadolivre.com.br/perfume-armaf-club-de-nuit-untold-105-ml-edp-compartilhavel/p/MLB22476503",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 329.9,
+          "url": "https://www.amazon.com.br/s?k=Armaf+Club+de+Nuit+Untold+105ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "club-de-nuit-sillage",
+      "name": "Club de Nuit Sillage",
+      "brand": "Armaf",
+      "volume": "105 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Creed Silver Mountain Water",
+      "category": "frescos",
+      "occasions": [
+        "Trabalho",
+        "Dia a Dia",
+        "Verão"
+      ],
+      "seasons": [
+        "Verão",
+        "Primavera"
+      ],
+      "rating": 4.8,
+      "longevityHours": 10,
+      "projection": "Forte",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_985168-MLU73212961605_122023-O.webp",
+      "searchQuery": "Armaf Club de Nuit Sillage Eau de Parfum 105ml original",
+      "minValidPrice": 220,
+      "maxValidPrice": 460,
+      "averageMarketPrice": 388.99,
+      "description": "Bergamota gelada, groselha negra, chá metálico e almíscar limpo. Entrega fixação rara para um perfume fresco de assinatura.",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Groselha Negra",
+          "Limão",
+          "Folha de Violeta",
+          "Gengibre"
+        ],
+        "heart": [
+          "Rosa",
+          "Íris",
+          "Jasmim"
+        ],
+        "base": [
+          "Ambroxan",
+          "Almíscar",
+          "Sândalo",
+          "Cedro"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 283.44,
+          "url": "https://www.mercadolivre.com.br/perfume-club-de-nuit-sillage-105ml-edp-masculino/p/MLB19040301",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 339.0,
+          "url": "https://www.amazon.com.br/s?k=Armaf+Club+de+Nuit+Sillage+105ml+Original",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "amber-oud-gold",
+      "name": "Amber Oud Gold Edition",
+      "brand": "Al Haramain",
+      "volume": "120 ml",
+      "concentration": "Eau de Parfum",
+      "gender": "Unissex",
+      "inspiredBy": "Xerjoff Erba Pura",
+      "category": "amadeirados",
+      "occasions": [
+        "Balada",
+        "Casamento",
+        "Noite"
+      ],
+      "seasons": [
+        "Verão",
+        "Outono",
+        "Primavera"
+      ],
+      "rating": 4.9,
+      "longevityHours": 14,
+      "projection": "Extrema",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_974724-MLA52223336894_102022-O.webp",
+      "searchQuery": "Al Haramain Amber Oud Gold Edition 120ml original",
+      "minValidPrice": 250,
+      "maxValidPrice": 520,
+      "averageMarketPrice": 429.0,
+      "description": "Frutado opulento de melão, abacaxi e baunilha ambarada com performance nuclear. Um dos perfumes árabes mais potentes do mercado.",
+      "notes": {
+        "top": [
+          "Bergamota",
+          "Notas Verdes"
+        ],
+        "heart": [
+          "Melão",
+          "Abacaxi",
+          "Notas Doces",
+          "Âmbar"
+        ],
+        "base": [
+          "Almíscar",
+          "Baunilha",
+          "Notas Amadeiradas"
+        ]
+      },
+      "offers": [
+        {
+          "store": "Mercado Livre",
+          "sellerBadge": "Loja Oficial · Platinum Verificado",
+          "price": 323.94,
+          "url": "https://www.mercadolivre.com.br/al-haramain-amber-oud-gold-edition-edp-120ml/p/MLB18923665",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
+        },
+        {
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 379.0,
+          "url": "https://www.amazon.com.br/s?k=Al+Haramain+Amber+Oud+Gold+Edition+120ml",
+          "verified": true,
+          "freeShipping": true,
+          "checkedAt": "2026-12-23T12:00:00.000Z"
         }
       ]
     }

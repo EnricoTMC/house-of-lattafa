@@ -1,4 +1,5 @@
 import { ExternalLink, ShieldCheck, Star } from 'lucide-react';
+import { buildAffiliateUrl } from '../data/affiliates';
 import { formatBRL, getBestOffer, getSavingsPercent, type Perfume } from '../data/types';
 
 interface PerfumeCardProps {
@@ -60,7 +61,7 @@ export function PerfumeCard({ perfume, onCompare }: PerfumeCardProps) {
             Comparar lojas
           </button>
           <a
-            href={best.url}
+            href={buildAffiliateUrl(best)}
             target="_blank"
             rel="noopener noreferrer"
             className="btn btn--gold btn--sm"

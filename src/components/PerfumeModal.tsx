@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import { ExternalLink, ShieldCheck, X } from 'lucide-react';
+import { buildAffiliateUrl } from '../data/affiliates';
 import { formatBRL, type Perfume } from '../data/types';
 
 interface PerfumeModalProps {
@@ -92,7 +93,7 @@ export function PerfumeModal({ perfume, onClose }: PerfumeModalProps) {
                   <div className="offer-right">
                     <span className="offer-price">{formatBRL(offer.price)}</span>
                     <a
-                      href={offer.url}
+                      href={buildAffiliateUrl(offer)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={`btn btn--sm ${idx === 0 ? 'btn--gold' : 'btn--dark'}`}

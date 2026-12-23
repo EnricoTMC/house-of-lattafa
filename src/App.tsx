@@ -15,7 +15,7 @@ import { PerfumeModal } from './components/PerfumeModal';
 const catalog = rawCatalog as CatalogData;
 
 const CATEGORY_TABS: { id: PerfumeCategory; label: string }[] = [
-  { id: 'all', label: 'Todos (12)' },
+  { id: 'all', label: `Todos (${catalog.perfumes.length})` },
   { id: 'best-deals', label: 'Maior Economia' },
   { id: 'doces', label: 'Bombas Doces' },
   { id: 'amadeirados', label: 'Amadeirados & Oud' },

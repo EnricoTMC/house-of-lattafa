@@ -11,6 +11,7 @@ export interface VerifiedOffer {
   sellerBadge: string;
   price: number;
   url: string;
+  affiliateUrl?: string;
   verified: boolean;
   freeShipping: boolean;
   checkedAt: string;
