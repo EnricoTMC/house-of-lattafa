@@ -1,5 +1,5 @@
 {
-  "lastUpdatedAt": "2026-12-23T12:00:00.000Z",
+  "lastUpdatedAt": "2026-12-23T18:42:47.516Z",
   "verifiedStoresCount": 4,
   "perfumes": [
     {
@@ -51,7 +51,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Loja Oficial · Platinum Verificado",
-          "price": 227.0,
+          "price": 227,
           "url": "https://www.mercadolivre.com.br/perfume-lattafa-khamrah-eau-de-parfum-100-ml/p/MLB22845568",
           "verified": true,
           "freeShipping": true,
@@ -102,7 +102,7 @@
       "searchQuery": "Lattafa Asad Eau de Parfum 100ml masculino original",
       "minValidPrice": 130,
       "maxValidPrice": 350,
-      "averageMarketPrice": 268.0,
+      "averageMarketPrice": 268,
       "description": "Especiado amadeirado intenso com pimenta preta, tabaco, café e baunilha seca. Entrega presença imediata por uma fração do preço de grife.",
       "notes": {
         "top": [
@@ -135,7 +135,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 198.0,
+          "price": 198,
           "url": "https://www.amazon.com.br/s?k=Lattafa+Asad+Eau+de+Parfum+100ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -251,7 +251,7 @@
       "searchQuery": "Armaf Club de Nuit Intense Man 105ml original",
       "minValidPrice": 185,
       "maxValidPrice": 390,
-      "averageMarketPrice": 299.0,
+      "averageMarketPrice": 299,
       "description": "Cítrico frutado com abacaxi, limão e fundo esfumaçado de bétula. Um dos perfumes mais versáteis e elogiados para qualquer ocasião.",
       "notes": {
         "top": [
@@ -276,7 +276,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Loja Oficial · Platinum Verificado",
-          "price": 237.0,
+          "price": 237,
           "url": "https://www.mercadolivre.com.br/perfume-club-de-nuit-edt-armaf-105ml-masculino/p/MLB7917167",
           "verified": true,
           "freeShipping": true,
@@ -294,7 +294,7 @@
         {
           "store": "Shopee Oficial",
           "sellerBadge": "Loja Indicada / Mall Verificada",
-          "price": 269.0,
+          "price": 269,
           "url": "https://shopee.com.br/search?keyword=Armaf%20Club%20de%20Nuit%20Intense%20105ml",
           "verified": true,
           "freeShipping": true,
@@ -353,7 +353,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Loja Oficial · Platinum Verificado",
-          "price": 189.0,
+          "price": 189,
           "url": "https://www.mercadolivre.com.br/perfume-arabe-lattafa-fakhar-black-masculino-eau-de-parfum-100ml/p/MLB24563064",
           "verified": true,
           "freeShipping": true,
@@ -395,7 +395,7 @@
       "searchQuery": "Rasasi Hawas for Him Eau de Parfum 100ml original",
       "minValidPrice": 155,
       "maxValidPrice": 350,
-      "averageMarketPrice": 259.0,
+      "averageMarketPrice": 259,
       "description": "Aquático frutado com ameixa, maçã e notas marinhas que projeta muito mesmo no calor intenso. Referência absoluta para dias quentes.",
       "notes": {
         "top": [
@@ -429,7 +429,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 219.0,
+          "price": 219,
           "url": "https://www.amazon.com.br/s?k=Rasasi+Hawas+for+Him+100ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -462,7 +462,7 @@
       "searchQuery": "Afnan 9PM Eau de Parfum 100ml original",
       "minValidPrice": 170,
       "maxValidPrice": 360,
-      "averageMarketPrice": 299.0,
+      "averageMarketPrice": 299,
       "description": "Bomba noturna de maçã doce, baunilha cremosa e fava tonka. Feito para dominar festas e baladas com fixação de madrugada inteira.",
       "notes": {
         "top": [
@@ -495,7 +495,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 249.0,
+          "price": 249,
           "url": "https://www.amazon.com.br/s?k=Afnan+9PM+Eau+de+Parfum+100ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -528,7 +528,7 @@
       "searchQuery": "Lattafa Badee Al Oud For Glory 100ml original",
       "minValidPrice": 145,
       "maxValidPrice": 340,
-      "averageMarketPrice": 245.0,
+      "averageMarketPrice": 245,
       "description": "Oud opulento com açafrão, noz-moscada e lavanda escura. Frasco luxuoso e cheiro de perfumaria de nicho de R$ 2.500 por preço acessível.",
       "notes": {
         "top": [
@@ -592,7 +592,7 @@
       "searchQuery": "Lattafa Eclaire Eau de Parfum 100ml feminino original",
       "minValidPrice": 180,
       "maxValidPrice": 390,
-      "averageMarketPrice": 319.0,
+      "averageMarketPrice": 319,
       "description": "Caramelo cremoso, leite quente, mel e baunilha envolvente. Um dos lançamentos gourmand mais virais da Lattafa para quem ama perfumes doces.",
       "notes": {
         "top": [
@@ -623,7 +623,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 279.0,
+          "price": 279,
           "url": "https://www.amazon.com.br/s?k=Lattafa+Eclaire+100ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -656,7 +656,7 @@
       "searchQuery": "Lattafa Oud Mood Eau de Parfum 100ml original",
       "minValidPrice": 130,
       "maxValidPrice": 310,
-      "averageMarketPrice": 229.0,
+      "averageMarketPrice": 229,
       "description": "Rosa, açafrão, caramelo resinoso e oud adocicado. Entrega a experiência árabe tradicional com fixação que passa de 12 horas na pele.",
       "notes": {
         "top": [
@@ -723,7 +723,7 @@
       "searchQuery": "Afnan Supremacy Silver Eau de Parfum 100ml original",
       "minValidPrice": 210,
       "maxValidPrice": 420,
-      "averageMarketPrice": 329.0,
+      "averageMarketPrice": 329,
       "description": "Abertura frutada de abacaxi e groselha negra com bétula elegante e limpa. Mais equilibrado e refinado para ambiente corporativo.",
       "notes": {
         "top": [
@@ -791,7 +791,7 @@
       "searchQuery": "Maison Alhambra Kismet Magic Angel 100ml original",
       "minValidPrice": 145,
       "maxValidPrice": 320,
-      "averageMarketPrice": 249.0,
+      "averageMarketPrice": 249,
       "description": "Conhaque quente, canela, fava tonka e carvalho doce. Alternativa mais alcoólica e próxima do Angels' Share com ótimo custo-benefício.",
       "notes": {
         "top": [
@@ -812,7 +812,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Platinum Verificado",
-          "price": 179.0,
+          "price": 179,
           "url": "https://www.mercadolivre.com.br/kismet-magic-maison-alhambra-eau-de-parfum-unissex-100-ml/p/MLB23678287",
           "verified": true,
           "freeShipping": true,
@@ -897,7 +897,7 @@
         {
           "store": "Shopee Oficial",
           "sellerBadge": "Loja Indicada / Mall Verificada",
-          "price": 239.0,
+          "price": 239,
           "url": "https://shopee.com.br/search?keyword=Lattafa%20Khamrah%20Qahwa%20100ml%20Original",
           "verified": true,
           "freeShipping": true,
@@ -951,7 +951,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Platinum Verificado",
-          "price": 159.0,
+          "price": 159,
           "url": "https://www.mercadolivre.com.br/lattafa-asad-zanzibar-masculino-100ml/p/MLB35836518",
           "verified": true,
           "freeShipping": true,
@@ -1023,19 +1023,19 @@
           "checkedAt": "2026-12-23T12:00:00.000Z"
         },
         {
-          "store": "Beleza na Web",
-          "sellerBadge": "Loja Oficial Verificada",
-          "price": 229.9,
-          "url": "https://www.belezanaweb.com.br/produto/yara-tous-lattafa-eau-de-parfum-perfume-feminino-100ml/",
+          "store": "Amazon Brasil",
+          "sellerBadge": "Vendedor Verificado · Entrega Prime",
+          "price": 214.9,
+          "url": "https://www.amazon.com.br/s?k=Lattafa+Yara+Tous+100ml+Original",
           "verified": true,
           "freeShipping": true,
           "checkedAt": "2026-12-23T12:00:00.000Z"
         },
         {
-          "store": "Amazon Brasil",
-          "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 214.9,
-          "url": "https://www.amazon.com.br/s?k=Lattafa+Yara+Tous+100ml+Original",
+          "store": "Beleza na Web",
+          "sellerBadge": "Loja Oficial Verificada",
+          "price": 229.9,
+          "url": "https://www.belezanaweb.com.br/produto/yara-tous-lattafa-eau-de-parfum-perfume-feminino-100ml/",
           "verified": true,
           "freeShipping": true,
           "checkedAt": "2026-12-23T12:00:00.000Z"
@@ -1130,7 +1130,7 @@
       "searchQuery": "Lattafa Pride Nebras Eau de Parfum 100ml original",
       "minValidPrice": 170,
       "maxValidPrice": 380,
-      "averageMarketPrice": 299.0,
+      "averageMarketPrice": 299,
       "description": "Baunilha cremosa, cacau quente e frutas vermelhas com acabamento luxuoso da linha Lattafa Pride. Viciante para amantes de gourmands.",
       "notes": {
         "top": [
@@ -1162,7 +1162,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 259.0,
+          "price": 259,
           "url": "https://www.amazon.com.br/s?k=Lattafa+Nebras+100ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -1196,7 +1196,7 @@
       "searchQuery": "Lattafa Fakhar Rose Feminino Eau de Parfum 100ml original",
       "minValidPrice": 135,
       "maxValidPrice": 330,
-      "averageMarketPrice": 255.0,
+      "averageMarketPrice": 255,
       "description": "Floral branco marcante com tuberosa, jasmim, romã e baunilha elegante. Conhecido como o perfume da sereia pelo brilho e rastro refinado.",
       "notes": {
         "top": [
@@ -1222,7 +1222,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Loja Oficial · Platinum Verificado",
-          "price": 169.0,
+          "price": 169,
           "url": "https://www.mercadolivre.com.br/perfume-da-sereia-lattafa-fakhar-rose-feminino-eau-de-parfum/p/MLB64151935",
           "verified": true,
           "freeShipping": true,
@@ -1264,7 +1264,7 @@
       "searchQuery": "Lattafa Maahir Legacy Eau de Parfum 100ml original",
       "minValidPrice": 175,
       "maxValidPrice": 380,
-      "averageMarketPrice": 289.0,
+      "averageMarketPrice": 289,
       "description": "Lima fresca, hortelã gelada, toranja e lavanda metálica em frasco escultural prateado. Um dos melhores frescos árabes para dias muito quentes.",
       "notes": {
         "top": [
@@ -1291,7 +1291,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Platinum Verificado",
-          "price": 229.0,
+          "price": 229,
           "url": "https://www.mercadolivre.com.br/lattafa-maahir-legacy-edp-masculino/p/MLB37755803",
           "verified": true,
           "freeShipping": true,
@@ -1300,7 +1300,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 259.0,
+          "price": 259,
           "url": "https://www.amazon.com.br/s?k=Lattafa+Maahir+Legacy+100ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -1353,7 +1353,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Platinum Verificado",
-          "price": 128.0,
+          "price": 128,
           "url": "https://www.mercadolivre.com.br/perfume-arabe-raghba-lattafa-edp-100ml-50ml/p/MLB27771126",
           "verified": true,
           "freeShipping": true,
@@ -1396,7 +1396,7 @@
       "searchQuery": "Afnan Turathi Blue Eau de Parfum 90ml original",
       "minValidPrice": 195,
       "maxValidPrice": 390,
-      "averageMarketPrice": 319.0,
+      "averageMarketPrice": 319,
       "description": "Explosão cítrica de toranja suculenta com âmbar moderno e madeiras limpas. Considerado um dos melhores perfumes árabes masculinos de assinatura.",
       "notes": {
         "top": [
@@ -1417,7 +1417,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Loja Oficial · Platinum Verificado",
-          "price": 249.0,
+          "price": 249,
           "url": "https://www.mercadolivre.com.br/perfume-arabe-afnan-turathi-blue-edp-90ml/p/MLB24828377",
           "verified": true,
           "freeShipping": true,
@@ -1426,7 +1426,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 289.0,
+          "price": 289,
           "url": "https://www.amazon.com.br/s?k=Afnan+Turathi+Blue+90ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -1480,7 +1480,7 @@
         {
           "store": "Mercado Livre",
           "sellerBadge": "Loja Oficial · Platinum Verificado",
-          "price": 277.0,
+          "price": 277,
           "url": "https://www.mercadolivre.com.br/perfume-armaf-club-de-nuit-untold-105-ml-edp-compartilhavel/p/MLB22476503",
           "verified": true,
           "freeShipping": true,
@@ -1557,7 +1557,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 339.0,
+          "price": 339,
           "url": "https://www.amazon.com.br/s?k=Armaf+Club+de+Nuit+Sillage+105ml+Original",
           "verified": true,
           "freeShipping": true,
@@ -1591,7 +1591,7 @@
       "searchQuery": "Al Haramain Amber Oud Gold Edition 120ml original",
       "minValidPrice": 250,
       "maxValidPrice": 520,
-      "averageMarketPrice": 429.0,
+      "averageMarketPrice": 429,
       "description": "Frutado opulento de melão, abacaxi e baunilha ambarada com performance nuclear. Um dos perfumes árabes mais potentes do mercado.",
       "notes": {
         "top": [
@@ -1623,7 +1623,7 @@
         {
           "store": "Amazon Brasil",
           "sellerBadge": "Vendedor Verificado · Entrega Prime",
-          "price": 379.0,
+          "price": 379,
           "url": "https://www.amazon.com.br/s?k=Al+Haramain+Amber+Oud+Gold+Edition+120ml",
           "verified": true,
           "freeShipping": true,
